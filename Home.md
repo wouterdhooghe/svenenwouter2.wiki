@@ -1,3 +1,3 @@
-Welcome to the svenenwouter2 wiki!
+``Welcome to the svenenwouter2 wiki!
 
-Hier kan je eender wat schrijven en [links](/svenenwouter2/testpagina) aanmaken.
+Hier kan je eender wat schrijven en [links](https://github.com/wouterdhooghe/svenenwouter2/wiki/testpage) aanmaken.
